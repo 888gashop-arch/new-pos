@@ -1,0 +1,7 @@
+{
+  "name": "POS System",
+  "description": "A full-featured Point of Sale system with inventory management, low stock monitoring, and sales reporting. Designed with a functional, data-dense interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
